@@ -1,0 +1,29 @@
+[
+  {
+    "word": "meeting",
+    "part_of_speech": "noun",
+    "pronunciation": "/ˈmiːtɪŋ/",
+    "japanese": "会議",
+    "example_sentence": "We have a meeting at 3 o'clock today.",
+    "example_japanese": "今日3時に会議があります。",
+    "image_prompt": "Business people sitting around a conference table in an office meeting room, with a clock on the wall showing 3 o'clock"
+  },
+  {
+    "word": "schedule",
+    "part_of_speech": "noun",
+    "pronunciation": "/ˈskedʒuːl/",
+    "japanese": "予定、スケジュール",
+    "example_sentence": "Please check your schedule for next week.",
+    "example_japanese": "来週の予定を確認してください。",
+    "image_prompt": "A person looking at a calendar or planner on a desk, pointing at dates for the following week"
+  },
+  {
+    "word": "available",
+    "part_of_speech": "adjective",
+    "pronunciation": "/əˈveɪləbl/",
+    "japanese": "利用可能な、空いている",
+    "example_sentence": "The manager is available this afternoon.",
+    "example_japanese": "マネージャーは今日の午後空いています。",
+    "image_prompt": "A friendly manager sitting at a desk with an open door, gesturing welcomingly during afternoon time with sunlight coming through a window"
+  }
+]

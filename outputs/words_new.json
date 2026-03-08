@@ -1,0 +1,29 @@
+[
+  {
+    "word": "deliver",
+    "part_of_speech": "verb",
+    "pronunciation": "/dɪˈlɪvər/",
+    "japanese": "配達する",
+    "example_sentence": "The mail carrier will deliver the package tomorrow.",
+    "example_japanese": "郵便配達員が明日その荷物を配達します。",
+    "image_prompt": "A mail carrier in uniform holding a cardboard package at someone's front door"
+  },
+  {
+    "word": "office",
+    "part_of_speech": "noun",
+    "pronunciation": "/ˈɔːfɪs/",
+    "japanese": "オフィス、事務所",
+    "example_sentence": "She works in an office downtown.",
+    "example_japanese": "彼女は繁華街のオフィスで働いています。",
+    "image_prompt": "A modern office workspace with desks, computers, and a woman working at her desk near windows showing a city view"
+  },
+  {
+    "word": "purchase",
+    "part_of_speech": "verb",
+    "pronunciation": "/ˈpɜːrtʃəs/",
+    "japanese": "購入する",
+    "example_sentence": "I need to purchase a new laptop for work.",
+    "example_japanese": "仕事用に新しいノートパソコンを購入する必要があります。",
+    "image_prompt": "A person at an electronics store looking at and pointing to a laptop computer on display"
+  }
+]

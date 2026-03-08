@@ -1,0 +1,29 @@
+[
+  {
+    "word": "salary",
+    "part_of_speech": "noun",
+    "pronunciation": "/ˈsæləri/",
+    "japanese": "給料",
+    "example_sentence": "She receives her salary at the end of each month.",
+    "example_japanese": "彼女は毎月末に給料を受け取ります。",
+    "image_prompt": "A professional woman in business attire smiling while looking at a paycheck or bank statement at her desk"
+  },
+  {
+    "word": "expensive",
+    "part_of_speech": "adjective",
+    "pronunciation": "/ɪkˈspensɪv/",
+    "japanese": "高価な",
+    "example_sentence": "This restaurant is too expensive for lunch.",
+    "example_japanese": "このレストランはランチには高すぎます。",
+    "image_prompt": "An upscale restaurant interior with elegant table settings, fancy dishes, and a visible price menu showing high prices"
+  },
+  {
+    "word": "apply",
+    "part_of_speech": "verb",
+    "pronunciation": "/əˈplaɪ/",
+    "japanese": "応募する",
+    "example_sentence": "I want to apply for this job.",
+    "example_japanese": "私はこの仕事に応募したいです。",
+    "image_prompt": "A young person sitting at a computer filling out an online job application form on the screen"
+  }
+]

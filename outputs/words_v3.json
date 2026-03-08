@@ -1,0 +1,29 @@
+[
+  {
+    "word": "invoice",
+    "part_of_speech": "noun",
+    "pronunciation": "/ˈɪn.vɔɪs/",
+    "japanese": "請求書",
+    "example_sentence": "Please send me the invoice by email.",
+    "example_japanese": "請求書をメールで送ってください。",
+    "image_prompt": "A business person at a desk looking at a computer screen showing a document with itemized charges and payment details"
+  },
+  {
+    "word": "customer",
+    "part_of_speech": "noun",
+    "pronunciation": "/ˈkʌs.tə.mər/",
+    "japanese": "顧客、お客様",
+    "example_sentence": "The customer paid for the items at the counter.",
+    "example_japanese": "顧客はカウンターで商品の代金を支払いました。",
+    "image_prompt": "A smiling person at a store checkout counter handing money to a cashier"
+  },
+  {
+    "word": "receive",
+    "part_of_speech": "verb",
+    "pronunciation": "/rɪˈsiːv/",
+    "japanese": "受け取る",
+    "example_sentence": "I will receive the package tomorrow.",
+    "example_japanese": "私は明日その荷物を受け取ります。",
+    "image_prompt": "A person standing at their front door accepting a cardboard box from a delivery person"
+  }
+]

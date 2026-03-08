@@ -1,0 +1,29 @@
+[
+  {
+    "word": "appointment",
+    "part_of_speech": "noun",
+    "pronunciation": "/əˈpɔɪntmənt/",
+    "japanese": "予約、約束",
+    "example_sentence": "I have a doctor's appointment tomorrow morning.",
+    "example_japanese": "明日の朝、医者の予約があります。",
+    "image_prompt": "A person sitting in a medical clinic waiting room, checking their watch while waiting to see the doctor"
+  },
+  {
+    "word": "confirm",
+    "part_of_speech": "verb",
+    "pronunciation": "/kənˈfɜːrm/",
+    "japanese": "確認する",
+    "example_sentence": "Please confirm your reservation by email.",
+    "example_japanese": "メールで予約を確認してください。",
+    "image_prompt": "A person typing on a laptop computer, sending a confirmation email with a focused expression"
+  },
+  {
+    "word": "attend",
+    "part_of_speech": "verb",
+    "pronunciation": "/əˈtɛnd/",
+    "japanese": "出席する",
+    "example_sentence": "All employees must attend the training session.",
+    "example_japanese": "全従業員が研修会に出席しなければなりません。",
+    "image_prompt": "A group of business people sitting in chairs in a training room, listening attentively to a presentation"
+  }
+]

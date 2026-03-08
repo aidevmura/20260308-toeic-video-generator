@@ -1,0 +1,29 @@
+[
+  {
+    "word": "package",
+    "part_of_speech": "noun",
+    "pronunciation": "/ˈpækɪdʒ/",
+    "japanese": "小包、荷物",
+    "example_sentence": "The package arrived at my door this morning.",
+    "example_japanese": "小包が今朝、玄関に届きました。",
+    "image_prompt": "A cardboard box sitting on a doorstep in front of a house entrance in the morning light"
+  },
+  {
+    "word": "repair",
+    "part_of_speech": "verb",
+    "pronunciation": "/rɪˈper/",
+    "japanese": "修理する",
+    "example_sentence": "We need to repair the broken printer.",
+    "example_japanese": "壊れたプリンターを修理する必要があります。",
+    "image_prompt": "A technician working on fixing a broken office printer with tools on a desk"
+  },
+  {
+    "word": "discount",
+    "part_of_speech": "noun",
+    "pronunciation": "/ˈdɪskaʊnt/",
+    "japanese": "割引",
+    "example_sentence": "The store is offering a 20% discount this week.",
+    "example_japanese": "その店は今週20%の割引を提供しています。",
+    "image_prompt": "A retail store display with sale signs showing percentage off prices on various products"
+  }
+]
